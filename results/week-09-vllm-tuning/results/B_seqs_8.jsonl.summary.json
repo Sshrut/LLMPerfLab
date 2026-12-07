@@ -1,0 +1,24 @@
+{
+  "requests": 64,
+  "input_tokens_pattern": [
+    2048
+  ],
+  "output_tokens": 256,
+  "requested_request_rate": "inf",
+  "max_client_concurrency": 64,
+  "successful": 64,
+  "failed": 0,
+  "status_counts": {
+    "200": 64
+  },
+  "wall_sec": 16.17756724357605,
+  "completed_requests_per_sec": 3.9560954398390007,
+  "aggregate_output_tps": 1012.7604325987842,
+  "ttft_p50_sec": 7.377235595136881,
+  "ttft_p95_sec": 14.409459269139916,
+  "ttft_p99_sec": 14.480892195440829,
+  "e2e_p50_sec": 9.217653901316226,
+  "e2e_p95_sec": 16.112412013392895,
+  "e2e_p99_sec": 16.123657427933068,
+  "mean_itl_sec": 0.007182661917118743
+}
