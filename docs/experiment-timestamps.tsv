@@ -1,0 +1,303 @@
+week	original_archive_member	timestamp_source	first_recorded_utc	last_recorded_utc
+3	benchmarks/inference_runs.jsonl	timestamp_utc	2026-09-12T13:35:13.410471Z	2026-09-12T13:36:32.935373Z
+3	benchmarks/warm_inference_runs.jsonl	timestamp_utc	2026-09-12T13:37:52.928166Z	2026-09-12T13:38:06.263784Z
+3	benchmarks/prompt_length_runs.jsonl	timestamp_utc	2026-09-12T13:40:18.711468Z	2026-09-12T13:40:37.677177Z
+3	benchmarks/prompt_length_runs_fa3.jsonl	timestamp_utc	2026-09-12T14:01:50.653590Z	2026-09-12T14:02:12.542636Z
+3	benchmarks/latency_breakdown_fa3.jsonl	timestamp_utc	2026-09-12T14:05:58.093234Z	2026-09-12T14:07:09.715932Z
+3	benchmarks/prefill_fa3.jsonl	timestamp_utc	2026-09-12T14:08:47.298014Z	2026-09-12T14:08:51.076113Z
+3	benchmarks/kv_cache_fa3.jsonl	timestamp_utc	2026-09-12T14:09:46.313873Z	2026-09-12T14:10:42.273943Z
+5	results/async_c1.jsonl	client_start_epoch	2026-09-23T00:30:40.361237Z	2026-09-23T00:30:40.361237Z
+5	results/async_c1.jsonl	client_end_epoch	2026-09-23T00:30:49.190340Z	2026-09-23T00:30:49.190340Z
+5	results/async_c4.jsonl	client_start_epoch	2026-09-23T00:30:52.595997Z	2026-09-23T00:30:52.626200Z
+5	results/async_c4.jsonl	client_end_epoch	2026-09-23T00:31:13.281213Z	2026-09-23T00:31:13.283357Z
+5	results/async_c16.jsonl	client_start_epoch	2026-09-23T00:31:16.708609Z	2026-09-23T00:31:16.744505Z
+5	results/async_c16.jsonl	client_end_epoch	2026-09-23T00:32:35.685956Z	2026-09-23T00:32:35.690976Z
+5	results/threaded_c1.jsonl	client_start_epoch	2026-09-23T00:32:39.127815Z	2026-09-23T00:32:39.127815Z
+5	results/threaded_c1.jsonl	client_end_epoch	2026-09-23T00:32:44.633655Z	2026-09-23T00:32:44.633655Z
+5	results/threaded_c2.jsonl	client_start_epoch	2026-09-23T00:32:48.073062Z	2026-09-23T00:32:48.101979Z
+5	results/threaded_c2.jsonl	client_end_epoch	2026-09-23T00:33:00.392446Z	2026-09-23T00:33:00.430755Z
+5	results/threaded_c4.jsonl	client_start_epoch	2026-09-23T00:33:03.846702Z	2026-09-23T00:33:03.877006Z
+5	results/threaded_c4.jsonl	client_end_epoch	2026-09-23T00:34:04.954860Z	2026-09-23T00:34:05.323427Z
+5	results/threaded_c8.jsonl	client_start_epoch	2026-09-23T00:34:08.791244Z	2026-09-23T00:34:08.827834Z
+5	results/threaded_c8.jsonl	client_end_epoch	2026-09-23T00:37:10.579327Z	2026-09-23T00:37:13.390362Z
+5	results/threaded_c16.jsonl	client_start_epoch	2026-09-23T00:37:16.892298Z	2026-09-23T00:37:16.931281Z
+5	results/threaded_c16.jsonl	client_end_epoch	2026-09-23T00:42:57.814732Z	2026-09-23T00:43:03.802958Z
+5	results/threaded_c32.jsonl	client_start_epoch	2026-09-23T00:43:07.275025Z	2026-09-23T00:43:07.318463Z
+5	results/threaded_c32.jsonl	client_end_epoch	2026-09-23T00:53:07.451720Z	2026-09-23T00:53:07.459857Z
+5	results/threaded_c100.jsonl	client_start_epoch	2026-09-23T00:53:10.878376Z	2026-09-23T00:53:10.951654Z
+5	results/threaded_c100.jsonl	client_end_epoch	2026-09-23T01:03:11.140564Z	2026-09-23T01:03:11.154449Z
+5	logs/experiment_start.txt	explicit timestamp log	2026-09-23T00:30:22Z	2026-09-23T00:30:22Z
+5	logs/async_c1_start.txt	explicit timestamp log	2026-09-23T00:30:40Z	2026-09-23T00:30:40Z
+5	logs/async_c1_end.txt	explicit timestamp log	2026-09-23T00:30:49Z	2026-09-23T00:30:49Z
+5	logs/async_c4_start.txt	explicit timestamp log	2026-09-23T00:30:52Z	2026-09-23T00:30:52Z
+5	logs/async_c4_end.txt	explicit timestamp log	2026-09-23T00:31:13Z	2026-09-23T00:31:13Z
+5	logs/async_c16_start.txt	explicit timestamp log	2026-09-23T00:31:16Z	2026-09-23T00:31:16Z
+5	logs/async_c16_end.txt	explicit timestamp log	2026-09-23T00:32:35Z	2026-09-23T00:32:35Z
+5	logs/threaded_c1_start.txt	explicit timestamp log	2026-09-23T00:32:38Z	2026-09-23T00:32:38Z
+5	logs/threaded_c1_end.txt	explicit timestamp log	2026-09-23T00:32:44Z	2026-09-23T00:32:44Z
+5	logs/threaded_c2_start.txt	explicit timestamp log	2026-09-23T00:32:47Z	2026-09-23T00:32:47Z
+5	logs/threaded_c2_end.txt	explicit timestamp log	2026-09-23T00:33:00Z	2026-09-23T00:33:00Z
+5	logs/threaded_c4_start.txt	explicit timestamp log	2026-09-23T00:33:03Z	2026-09-23T00:33:03Z
+5	logs/threaded_c4_end.txt	explicit timestamp log	2026-09-23T00:34:05Z	2026-09-23T00:34:05Z
+5	logs/threaded_c8_start.txt	explicit timestamp log	2026-09-23T00:34:08Z	2026-09-23T00:34:08Z
+5	logs/threaded_c8_end.txt	explicit timestamp log	2026-09-23T00:37:13Z	2026-09-23T00:37:13Z
+5	logs/threaded_c16_start.txt	explicit timestamp log	2026-09-23T00:37:16Z	2026-09-23T00:37:16Z
+5	logs/threaded_c16_end.txt	explicit timestamp log	2026-09-23T00:43:03Z	2026-09-23T00:43:03Z
+5	logs/threaded_c32_start.txt	explicit timestamp log	2026-09-23T00:43:07Z	2026-09-23T00:43:07Z
+5	logs/threaded_c32_end.txt	explicit timestamp log	2026-09-23T00:53:07Z	2026-09-23T00:53:07Z
+5	logs/threaded_c100_start.txt	explicit timestamp log	2026-09-23T00:53:10Z	2026-09-23T00:53:10Z
+5	logs/threaded_c100_end.txt	explicit timestamp log	2026-09-23T01:03:11Z	2026-09-23T01:03:11Z
+6	logs/experiment_start.txt	explicit timestamp log	2026-09-24T00:26:09Z	2026-09-24T00:26:09Z
+6	logs/experiment_end.txt	explicit timestamp log	2026-09-24T00:28:41Z	2026-09-24T00:28:41Z
+6	attempts/attempt1_shape_bug/logs/experiment_start.txt	explicit timestamp log	2026-09-24T00:19:18Z	2026-09-24T00:19:18Z
+6	attempts/attempt1_shape_bug/logs/experiment_end.txt	explicit timestamp log	2026-09-24T00:21:26Z	2026-09-24T00:21:26Z
+7	results/p1_ctx4k_c1.jsonl	request_start_epoch	2026-09-24T18:02:23.055486Z	2026-09-24T18:02:23.055486Z
+7	results/p1_ctx4k_c1.jsonl	request_end_epoch	2026-09-24T18:03:02.233822Z	2026-09-24T18:03:02.233822Z
+7	results/p1_ctx4k_c2.jsonl	request_start_epoch	2026-09-24T18:03:05.814603Z	2026-09-24T18:03:05.843827Z
+7	results/p1_ctx4k_c2.jsonl	request_end_epoch	2026-09-24T18:03:06.789624Z	2026-09-24T18:03:08.218717Z
+7	results/p1_ctx4k_c4.jsonl	request_start_epoch	2026-09-24T18:03:11.853225Z	2026-09-24T18:03:11.883241Z
+7	results/p1_ctx4k_c4.jsonl	request_end_epoch	2026-09-24T18:03:12.801967Z	2026-09-24T18:03:17.212254Z
+7	results/p1_ctx4k_c8.jsonl	request_start_epoch	2026-09-24T18:03:20.697220Z	2026-09-24T18:03:20.729864Z
+7	results/p1_ctx4k_c8.jsonl	request_end_epoch	2026-09-24T18:03:21.708060Z	2026-09-24T18:03:30.631941Z
+7	results/p2_ctx4k_c1.jsonl	request_start_epoch	2026-09-24T18:03:51.256097Z	2026-09-24T18:03:51.256097Z
+7	results/p2_ctx4k_c1.jsonl	request_end_epoch	2026-09-24T18:03:54.416753Z	2026-09-24T18:03:54.416753Z
+7	results/p2_ctx4k_c2.jsonl	request_start_epoch	2026-09-24T18:03:58.294389Z	2026-09-24T18:03:58.323529Z
+7	results/p2_ctx4k_c2.jsonl	request_end_epoch	2026-09-24T18:04:13.318279Z	2026-09-24T18:04:13.335914Z
+7	results/p2_ctx4k_c4.jsonl	request_start_epoch	2026-09-24T18:04:16.777871Z	2026-09-24T18:04:16.808900Z
+7	results/p2_ctx4k_c4.jsonl	request_end_epoch	2026-09-24T18:04:18.399429Z	2026-09-24T18:04:29.487389Z
+7	results/p2_ctx4k_c8.jsonl	request_start_epoch	2026-09-24T18:04:33.790261Z	2026-09-24T18:04:33.822160Z
+7	results/p2_ctx4k_c8.jsonl	request_end_epoch	2026-09-24T18:04:35.388703Z	2026-09-24T18:04:42.235429Z
+7	results/p4_ctx4k_c1.jsonl	request_start_epoch	2026-09-24T18:05:03.195039Z	2026-09-24T18:05:03.195039Z
+7	results/p4_ctx4k_c1.jsonl	request_end_epoch	2026-09-24T18:05:06.384588Z	2026-09-24T18:05:06.384588Z
+7	results/p4_ctx4k_c2.jsonl	request_start_epoch	2026-09-24T18:05:09.995371Z	2026-09-24T18:05:10.025707Z
+7	results/p4_ctx4k_c2.jsonl	request_end_epoch	2026-09-24T18:05:11.690595Z	2026-09-24T18:05:11.885056Z
+7	results/p4_ctx4k_c4.jsonl	request_start_epoch	2026-09-24T18:05:16.179331Z	2026-09-24T18:05:16.210087Z
+7	results/p4_ctx4k_c4.jsonl	request_end_epoch	2026-09-24T18:05:19.200239Z	2026-09-24T18:05:19.239880Z
+7	results/p4_ctx4k_c8.jsonl	request_start_epoch	2026-09-24T18:05:22.687126Z	2026-09-24T18:05:22.720345Z
+7	results/p4_ctx4k_c8.jsonl	request_end_epoch	2026-09-24T18:05:24.994287Z	2026-09-24T18:05:35.092498Z
+7	results/p1_ctx16k_c1.jsonl	request_start_epoch	2026-09-24T18:05:57.494780Z	2026-09-24T18:05:57.494780Z
+7	results/p1_ctx16k_c1.jsonl	request_end_epoch	2026-09-24T18:06:00.519346Z	2026-09-24T18:06:00.519346Z
+7	results/p4_ctx16k_c4.jsonl	request_start_epoch	2026-09-24T18:06:22.310371Z	2026-09-24T18:06:22.341335Z
+7	results/p4_ctx16k_c4.jsonl	request_end_epoch	2026-09-24T18:06:38.685980Z	2026-09-24T18:06:38.784374Z
+7	results/queue_p1_q2_ctx4k_c8.jsonl	request_start_epoch	2026-09-24T18:07:00.286284Z	2026-09-24T18:07:00.319597Z
+7	results/queue_p1_q2_ctx4k_c8.jsonl	request_end_epoch	2026-09-24T18:07:06.109993Z	2026-09-24T18:07:32.323692Z
+7	logs/week7_start.txt	explicit timestamp log	2026-09-24T18:01:19Z	2026-09-24T18:01:19Z
+7	logs/p1_ctx4k_c1_start.txt	explicit timestamp log	2026-09-24T18:02:22Z	2026-09-24T18:02:22Z
+7	logs/p1_ctx4k_c1_end.txt	explicit timestamp log	2026-09-24T18:03:02Z	2026-09-24T18:03:02Z
+7	logs/p1_ctx4k_c2_start.txt	explicit timestamp log	2026-09-24T18:03:05Z	2026-09-24T18:03:05Z
+7	logs/p1_ctx4k_c2_end.txt	explicit timestamp log	2026-09-24T18:03:08Z	2026-09-24T18:03:08Z
+7	logs/p1_ctx4k_c4_start.txt	explicit timestamp log	2026-09-24T18:03:11Z	2026-09-24T18:03:11Z
+7	logs/p1_ctx4k_c4_end.txt	explicit timestamp log	2026-09-24T18:03:17Z	2026-09-24T18:03:17Z
+7	logs/p1_ctx4k_c8_start.txt	explicit timestamp log	2026-09-24T18:03:20Z	2026-09-24T18:03:20Z
+7	logs/p1_ctx4k_c8_end.txt	explicit timestamp log	2026-09-24T18:03:30Z	2026-09-24T18:03:30Z
+7	logs/p2_ctx4k_c1_start.txt	explicit timestamp log	2026-09-24T18:03:51Z	2026-09-24T18:03:51Z
+7	logs/p2_ctx4k_c1_end.txt	explicit timestamp log	2026-09-24T18:03:54Z	2026-09-24T18:03:54Z
+7	logs/p2_ctx4k_c2_start.txt	explicit timestamp log	2026-09-24T18:03:58Z	2026-09-24T18:03:58Z
+7	logs/p2_ctx4k_c2_end.txt	explicit timestamp log	2026-09-24T18:04:13Z	2026-09-24T18:04:13Z
+7	logs/p2_ctx4k_c4_start.txt	explicit timestamp log	2026-09-24T18:04:16Z	2026-09-24T18:04:16Z
+7	logs/p2_ctx4k_c4_end.txt	explicit timestamp log	2026-09-24T18:04:30Z	2026-09-24T18:04:30Z
+7	logs/p2_ctx4k_c8_start.txt	explicit timestamp log	2026-09-24T18:04:33Z	2026-09-24T18:04:33Z
+7	logs/p2_ctx4k_c8_end.txt	explicit timestamp log	2026-09-24T18:04:42Z	2026-09-24T18:04:42Z
+7	logs/p4_ctx4k_c1_start.txt	explicit timestamp log	2026-09-24T18:05:02Z	2026-09-24T18:05:02Z
+7	logs/p4_ctx4k_c1_end.txt	explicit timestamp log	2026-09-24T18:05:06Z	2026-09-24T18:05:06Z
+7	logs/p4_ctx4k_c2_start.txt	explicit timestamp log	2026-09-24T18:05:09Z	2026-09-24T18:05:09Z
+7	logs/p4_ctx4k_c2_end.txt	explicit timestamp log	2026-09-24T18:05:12Z	2026-09-24T18:05:12Z
+7	logs/p4_ctx4k_c4_start.txt	explicit timestamp log	2026-09-24T18:05:15Z	2026-09-24T18:05:15Z
+7	logs/p4_ctx4k_c4_end.txt	explicit timestamp log	2026-09-24T18:05:19Z	2026-09-24T18:05:19Z
+7	logs/p4_ctx4k_c8_start.txt	explicit timestamp log	2026-09-24T18:05:22Z	2026-09-24T18:05:22Z
+7	logs/p4_ctx4k_c8_end.txt	explicit timestamp log	2026-09-24T18:05:36Z	2026-09-24T18:05:36Z
+7	logs/p1_ctx16k_c1_start.txt	explicit timestamp log	2026-09-24T18:05:57Z	2026-09-24T18:05:57Z
+7	logs/p1_ctx16k_c1_end.txt	explicit timestamp log	2026-09-24T18:06:01Z	2026-09-24T18:06:01Z
+7	logs/p4_ctx16k_c4_start.txt	explicit timestamp log	2026-09-24T18:06:22Z	2026-09-24T18:06:22Z
+7	logs/p4_ctx16k_c4_end.txt	explicit timestamp log	2026-09-24T18:06:39Z	2026-09-24T18:06:39Z
+7	logs/queue_p1_q2_ctx4k_c8_start.txt	explicit timestamp log	2026-09-24T18:07:00Z	2026-09-24T18:07:00Z
+7	logs/queue_p1_q2_ctx4k_c8_end.txt	explicit timestamp log	2026-09-24T18:07:32Z	2026-09-24T18:07:32Z
+7	logs/week7_end.txt	explicit timestamp log	2026-09-24T18:07:38Z	2026-09-24T18:07:38Z
+8	week8-vllm/results/baseline_smoke.jsonl	request_sent_iso	2026-09-29T19:09:38.667530Z	2026-09-29T19:09:38.667530Z
+8	week8-vllm/results/baseline_smoke.jsonl.summary.json	started_epoch	2026-09-29T19:09:38.654273Z	2026-09-29T19:09:38.654273Z
+8	week8-vllm/results/baseline_smoke.jsonl.summary.json	ended_epoch	2026-09-29T19:09:39.415650Z	2026-09-29T19:09:39.415650Z
+8	week8-vllm/results/A_continuous.jsonl	request_sent_iso	2026-09-29T19:09:50.309459Z	2026-09-29T19:09:53.343709Z
+8	week8-vllm/results/A_continuous.jsonl.summary.json	started_epoch	2026-09-29T19:09:50.295642Z	2026-09-29T19:09:50.295642Z
+8	week8-vllm/results/A_continuous.jsonl.summary.json	ended_epoch	2026-09-29T19:10:00.160912Z	2026-09-29T19:10:00.160912Z
+8	week8-vllm/results/B_kv_2k.jsonl	request_sent_iso	2026-09-29T19:10:11.016081Z	2026-09-29T19:10:11.016081Z
+8	week8-vllm/results/B_kv_2k.jsonl.summary.json	started_epoch	2026-09-29T19:10:10.998726Z	2026-09-29T19:10:10.998726Z
+8	week8-vllm/results/B_kv_2k.jsonl.summary.json	ended_epoch	2026-09-29T19:10:13.277370Z	2026-09-29T19:10:13.277370Z
+8	week8-vllm/results/B_kv_8k.jsonl	request_sent_iso	2026-09-29T19:10:24.062866Z	2026-09-29T19:10:24.062866Z
+8	week8-vllm/results/B_kv_8k.jsonl.summary.json	started_epoch	2026-09-29T19:10:24.049435Z	2026-09-29T19:10:24.049435Z
+8	week8-vllm/results/B_kv_8k.jsonl.summary.json	ended_epoch	2026-09-29T19:10:26.547066Z	2026-09-29T19:10:26.547066Z
+8	week8-vllm/results/B_kv_16k.jsonl	request_sent_iso	2026-09-29T19:10:37.538837Z	2026-09-29T19:10:37.538837Z
+8	week8-vllm/results/B_kv_16k.jsonl.summary.json	started_epoch	2026-09-29T19:10:37.525239Z	2026-09-29T19:10:37.525239Z
+8	week8-vllm/results/B_kv_16k.jsonl.summary.json	ended_epoch	2026-09-29T19:10:40.345261Z	2026-09-29T19:10:40.345261Z
+8	week8-vllm/results/B_kv_32k.jsonl	request_sent_iso	2026-09-29T19:10:51.293388Z	2026-09-29T19:10:51.293388Z
+8	week8-vllm/results/B_kv_32k.jsonl.summary.json	started_epoch	2026-09-29T19:10:51.275937Z	2026-09-29T19:10:51.275937Z
+8	week8-vllm/results/B_kv_32k.jsonl.summary.json	ended_epoch	2026-09-29T19:10:54.910527Z	2026-09-29T19:10:54.910527Z
+8	week8-vllm/results/B_kv_mix.jsonl	request_sent_iso	2026-09-29T19:11:06.040082Z	2026-09-29T19:11:06.077458Z
+8	week8-vllm/results/B_kv_mix.jsonl.summary.json	started_epoch	2026-09-29T19:11:06.023979Z	2026-09-29T19:11:06.023979Z
+8	week8-vllm/results/B_kv_mix.jsonl.summary.json	ended_epoch	2026-09-29T19:11:11.140640Z	2026-09-29T19:11:11.140640Z
+8	week8-vllm/results/chunked_on_smoke.jsonl	request_sent_iso	2026-09-29T19:13:58.554210Z	2026-09-29T19:13:58.554210Z
+8	week8-vllm/results/chunked_on_smoke.jsonl.summary.json	started_epoch	2026-09-29T19:13:58.540997Z	2026-09-29T19:13:58.540997Z
+8	week8-vllm/results/chunked_on_smoke.jsonl.summary.json	ended_epoch	2026-09-29T19:13:59.293358Z	2026-09-29T19:13:59.293358Z
+8	week8-vllm/results/C_chunked_on.jsonl	request_sent_iso	2026-09-29T19:14:09.987399Z	2026-09-29T19:14:11.019801Z
+8	week8-vllm/results/C_chunked_on.jsonl.summary.json	started_epoch	2026-09-29T19:14:09.971207Z	2026-09-29T19:14:09.971207Z
+8	week8-vllm/results/C_chunked_on.jsonl.summary.json	ended_epoch	2026-09-29T19:14:17.583872Z	2026-09-29T19:14:17.583872Z
+8	week8-vllm/results/chunked_off_smoke.jsonl	request_sent_iso	2026-09-29T19:16:53.718016Z	2026-09-29T19:16:53.718016Z
+8	week8-vllm/results/chunked_off_smoke.jsonl.summary.json	started_epoch	2026-09-29T19:16:53.703923Z	2026-09-29T19:16:53.703923Z
+8	week8-vllm/results/chunked_off_smoke.jsonl.summary.json	ended_epoch	2026-09-29T19:16:54.451877Z	2026-09-29T19:16:54.451877Z
+8	week8-vllm/results/C_chunked_off.jsonl	request_sent_iso	2026-09-29T19:17:05.143121Z	2026-09-29T19:17:06.175903Z
+8	week8-vllm/results/C_chunked_off.jsonl.summary.json	started_epoch	2026-09-29T19:17:05.129112Z	2026-09-29T19:17:05.129112Z
+8	week8-vllm/results/C_chunked_off.jsonl.summary.json	ended_epoch	2026-09-29T19:17:17.009597Z	2026-09-29T19:17:17.009597Z
+8	week8-vllm/results/prefix_off_smoke.jsonl	request_sent_iso	2026-09-29T19:20:01.178902Z	2026-09-29T19:20:01.178902Z
+8	week8-vllm/results/prefix_off_smoke.jsonl.summary.json	started_epoch	2026-09-29T19:20:01.165673Z	2026-09-29T19:20:01.165673Z
+8	week8-vllm/results/prefix_off_smoke.jsonl.summary.json	ended_epoch	2026-09-29T19:20:01.909060Z	2026-09-29T19:20:01.909060Z
+8	week8-vllm/results/D_prefix_off.jsonl	request_sent_iso	2026-09-29T19:20:12.627711Z	2026-09-29T19:20:15.128583Z
+8	week8-vllm/results/D_prefix_off.jsonl.summary.json	started_epoch	2026-09-29T19:20:12.618642Z	2026-09-29T19:20:12.618642Z
+8	week8-vllm/results/D_prefix_off.jsonl.summary.json	ended_epoch	2026-09-29T19:20:15.631422Z	2026-09-29T19:20:15.631422Z
+8	week8-vllm/results/prefix_on_smoke.jsonl	request_sent_iso	2026-09-29T19:21:38.148488Z	2026-09-29T19:21:38.148488Z
+8	week8-vllm/results/prefix_on_smoke.jsonl.summary.json	started_epoch	2026-09-29T19:21:38.134518Z	2026-09-29T19:21:38.134518Z
+8	week8-vllm/results/prefix_on_smoke.jsonl.summary.json	ended_epoch	2026-09-29T19:21:38.382676Z	2026-09-29T19:21:38.382676Z
+8	week8-vllm/results/D_prefix_on.jsonl	request_sent_iso	2026-09-29T19:21:49.779160Z	2026-09-29T19:21:51.170754Z
+8	week8-vllm/results/D_prefix_on.jsonl.summary.json	started_epoch	2026-09-29T19:21:49.770282Z	2026-09-29T19:21:49.770282Z
+8	week8-vllm/results/D_prefix_on.jsonl.summary.json	ended_epoch	2026-09-29T19:21:51.501068Z	2026-09-29T19:21:51.501068Z
+8	week8-vllm/results/pressure_smoke.jsonl	request_sent_iso	2026-09-29T19:24:26.786005Z	2026-09-29T19:24:26.786005Z
+8	week8-vllm/results/pressure_smoke.jsonl.summary.json	started_epoch	2026-09-29T19:24:26.771740Z	2026-09-29T19:24:26.771740Z
+8	week8-vllm/results/pressure_smoke.jsonl.summary.json	ended_epoch	2026-09-29T19:24:27.522626Z	2026-09-29T19:24:27.522626Z
+8	week8-vllm/results/E_pressure_c4.jsonl	request_sent_iso	2026-09-29T19:24:38.204612Z	2026-09-29T19:24:38.237864Z
+8	week8-vllm/results/E_pressure_c4.jsonl.summary.json	started_epoch	2026-09-29T19:24:38.190532Z	2026-09-29T19:24:38.190532Z
+8	week8-vllm/results/E_pressure_c4.jsonl.summary.json	ended_epoch	2026-09-29T19:24:58.678016Z	2026-09-29T19:24:58.678016Z
+8	week8-vllm/results/E_pressure_c8.jsonl	request_sent_iso	2026-09-29T19:25:09.561973Z	2026-09-29T19:25:09.598334Z
+8	week8-vllm/results/E_pressure_c8.jsonl.summary.json	started_epoch	2026-09-29T19:25:09.547343Z	2026-09-29T19:25:09.547343Z
+8	week8-vllm/results/E_pressure_c8.jsonl.summary.json	ended_epoch	2026-09-29T19:25:51.652436Z	2026-09-29T19:25:51.652436Z
+8	week8-vllm/results/E_pressure_c12.jsonl	request_sent_iso	2026-09-29T19:26:02.499377Z	2026-09-29T19:26:02.536214Z
+8	week8-vllm/results/E_pressure_c12.jsonl.summary.json	started_epoch	2026-09-29T19:26:02.485487Z	2026-09-29T19:26:02.485487Z
+8	week8-vllm/results/E_pressure_c12.jsonl.summary.json	ended_epoch	2026-09-29T19:26:54.560263Z	2026-09-29T19:26:54.560263Z
+8	week8-vllm/results/E_pressure_c16.jsonl	request_sent_iso	2026-09-29T19:27:05.386676Z	2026-09-29T19:27:05.429294Z
+8	week8-vllm/results/E_pressure_c16.jsonl.summary.json	started_epoch	2026-09-29T19:27:05.372230Z	2026-09-29T19:27:05.372230Z
+8	week8-vllm/results/E_pressure_c16.jsonl.summary.json	ended_epoch	2026-09-29T19:28:17.918626Z	2026-09-29T19:28:17.918626Z
+8	week8-vllm/telemetry/A_continuous_start.txt	explicit timestamp log	2026-09-29T19:09:42Z	2026-09-29T19:09:42Z
+8	week8-vllm/telemetry/A_continuous_end.txt	explicit timestamp log	2026-09-29T19:10:01Z	2026-09-29T19:10:01Z
+8	week8-vllm/telemetry/B_kv_2k_start.txt	explicit timestamp log	2026-09-29T19:10:03Z	2026-09-29T19:10:03Z
+8	week8-vllm/telemetry/B_kv_2k_end.txt	explicit timestamp log	2026-09-29T19:10:14Z	2026-09-29T19:10:14Z
+8	week8-vllm/telemetry/B_kv_8k_start.txt	explicit timestamp log	2026-09-29T19:10:16Z	2026-09-29T19:10:16Z
+8	week8-vllm/telemetry/B_kv_8k_end.txt	explicit timestamp log	2026-09-29T19:10:27Z	2026-09-29T19:10:27Z
+8	week8-vllm/telemetry/B_kv_16k_start.txt	explicit timestamp log	2026-09-29T19:10:29Z	2026-09-29T19:10:29Z
+8	week8-vllm/telemetry/B_kv_16k_end.txt	explicit timestamp log	2026-09-29T19:10:41Z	2026-09-29T19:10:41Z
+8	week8-vllm/telemetry/B_kv_32k_start.txt	explicit timestamp log	2026-09-29T19:10:43Z	2026-09-29T19:10:43Z
+8	week8-vllm/telemetry/B_kv_32k_end.txt	explicit timestamp log	2026-09-29T19:10:55Z	2026-09-29T19:10:55Z
+8	week8-vllm/telemetry/B_kv_mix_start.txt	explicit timestamp log	2026-09-29T19:10:58Z	2026-09-29T19:10:58Z
+8	week8-vllm/telemetry/B_kv_mix_end.txt	explicit timestamp log	2026-09-29T19:11:12Z	2026-09-29T19:11:12Z
+8	week8-vllm/telemetry/C_chunked_on_start.txt	explicit timestamp log	2026-09-29T19:14:02Z	2026-09-29T19:14:02Z
+8	week8-vllm/telemetry/C_chunked_on_end.txt	explicit timestamp log	2026-09-29T19:14:18Z	2026-09-29T19:14:18Z
+8	week8-vllm/telemetry/C_chunked_off_start.txt	explicit timestamp log	2026-09-29T19:16:57Z	2026-09-29T19:16:57Z
+8	week8-vllm/telemetry/C_chunked_off_end.txt	explicit timestamp log	2026-09-29T19:17:17Z	2026-09-29T19:17:17Z
+8	week8-vllm/telemetry/D_prefix_off_start.txt	explicit timestamp log	2026-09-29T19:20:04Z	2026-09-29T19:20:04Z
+8	week8-vllm/telemetry/D_prefix_off_end.txt	explicit timestamp log	2026-09-29T19:20:16Z	2026-09-29T19:20:16Z
+8	week8-vllm/telemetry/D_prefix_on_start.txt	explicit timestamp log	2026-09-29T19:21:41Z	2026-09-29T19:21:41Z
+8	week8-vllm/telemetry/D_prefix_on_end.txt	explicit timestamp log	2026-09-29T19:21:52Z	2026-09-29T19:21:52Z
+8	week8-vllm/telemetry/E_pressure_c4_start.txt	explicit timestamp log	2026-09-29T19:24:30Z	2026-09-29T19:24:30Z
+8	week8-vllm/telemetry/E_pressure_c4_end.txt	explicit timestamp log	2026-09-29T19:24:59Z	2026-09-29T19:24:59Z
+8	week8-vllm/telemetry/E_pressure_c8_start.txt	explicit timestamp log	2026-09-29T19:25:01Z	2026-09-29T19:25:01Z
+8	week8-vllm/telemetry/E_pressure_c8_end.txt	explicit timestamp log	2026-09-29T19:25:52Z	2026-09-29T19:25:52Z
+8	week8-vllm/telemetry/E_pressure_c12_start.txt	explicit timestamp log	2026-09-29T19:25:54Z	2026-09-29T19:25:54Z
+8	week8-vllm/telemetry/E_pressure_c12_end.txt	explicit timestamp log	2026-09-29T19:26:55Z	2026-09-29T19:26:55Z
+8	week8-vllm/telemetry/E_pressure_c16_start.txt	explicit timestamp log	2026-09-29T19:26:57Z	2026-09-29T19:26:57Z
+8	week8-vllm/telemetry/E_pressure_c16_end.txt	explicit timestamp log	2026-09-29T19:28:18Z	2026-09-29T19:28:18Z
+9	week9-vllm/results/A_rate_0_5.jsonl	send_epoch	2026-10-01T21:23:27.550615Z	2026-10-01T21:24:30.841679Z
+9	week9-vllm/results/A_rate_0_5.jsonl	done_epoch	2026-10-01T21:23:28.878028Z	2026-10-01T21:24:32.002625Z
+9	week9-vllm/results/A_rate_1.jsonl	send_epoch	2026-10-01T21:24:43.678471Z	2026-10-01T21:25:15.309877Z
+9	week9-vllm/results/A_rate_1.jsonl	done_epoch	2026-10-01T21:24:45.206347Z	2026-10-01T21:25:16.465277Z
+9	week9-vllm/results/A_rate_2.jsonl	send_epoch	2026-10-01T21:25:28.052303Z	2026-10-01T21:25:43.866133Z
+9	week9-vllm/results/A_rate_2.jsonl	done_epoch	2026-10-01T21:25:29.921000Z	2026-10-01T21:25:45.037509Z
+9	week9-vllm/results/A_rate_4.jsonl	send_epoch	2026-10-01T21:25:56.770918Z	2026-10-01T21:26:04.672931Z
+9	week9-vllm/results/A_rate_4.jsonl	done_epoch	2026-10-01T21:25:59.578802Z	2026-10-01T21:26:05.981482Z
+9	week9-vllm/results/A_rate_6.jsonl	send_epoch	2026-10-01T21:26:17.805531Z	2026-10-01T21:26:23.069041Z
+9	week9-vllm/results/A_rate_6.jsonl	done_epoch	2026-10-01T21:26:21.322830Z	2026-10-01T21:26:24.705658Z
+9	week9-vllm/results/A_rate_8.jsonl	send_epoch	2026-10-01T21:26:36.529891Z	2026-10-01T21:26:40.478502Z
+9	week9-vllm/results/A_rate_8.jsonl	done_epoch	2026-10-01T21:26:40.470719Z	2026-10-01T21:26:42.403025Z
+9	week9-vllm/results/A_rate_12.jsonl	send_epoch	2026-10-01T21:26:54.141442Z	2026-10-01T21:26:56.768842Z
+9	week9-vllm/results/A_rate_12.jsonl	done_epoch	2026-10-01T21:26:58.129795Z	2026-10-01T21:26:58.898553Z
+9	week9-vllm/results/A_rate_16.jsonl	send_epoch	2026-10-01T21:27:10.810827Z	2026-10-01T21:27:12.775416Z
+9	week9-vllm/results/A_rate_16.jsonl	done_epoch	2026-10-01T21:27:14.851131Z	2026-10-01T21:27:15.167675Z
+9	week9-vllm/results/B_seqs_8.jsonl	send_epoch	2026-10-01T21:30:08.925305Z	2026-10-01T21:30:08.994564Z
+9	week9-vllm/results/B_seqs_8.jsonl	done_epoch	2026-10-01T21:30:11.185868Z	2026-10-01T21:30:25.090192Z
+9	week9-vllm/results/B_seqs_16.jsonl	send_epoch	2026-10-01T21:33:22.670690Z	2026-10-01T21:33:22.736280Z
+9	week9-vllm/results/B_seqs_16.jsonl	done_epoch	2026-10-01T21:33:25.512552Z	2026-10-01T21:33:33.825558Z
+9	week9-vllm/results/B_seqs_32.jsonl	send_epoch	2026-10-01T21:36:30.535276Z	2026-10-01T21:36:30.602269Z
+9	week9-vllm/results/B_seqs_32.jsonl	done_epoch	2026-10-01T21:36:34.480111Z	2026-10-01T21:36:38.621521Z
+9	week9-vllm/results/B_seqs_64.jsonl	send_epoch	2026-10-01T21:38:13.124102Z	2026-10-01T21:38:13.187856Z
+9	week9-vllm/results/B_seqs_64.jsonl	done_epoch	2026-10-01T21:38:19.189590Z	2026-10-01T21:38:19.794246Z
+9	week9-vllm/results/C_tokens_512.jsonl	send_epoch	2026-10-01T21:40:40.876648Z	2026-10-01T21:40:45.290228Z
+9	week9-vllm/results/C_tokens_512.jsonl	done_epoch	2026-10-01T21:40:46.714215Z	2026-10-01T21:40:53.067236Z
+9	week9-vllm/results/C_tokens_1024.jsonl	send_epoch	2026-10-01T21:43:47.270098Z	2026-10-01T21:43:51.683750Z
+9	week9-vllm/results/C_tokens_1024.jsonl	done_epoch	2026-10-01T21:43:55.551802Z	2026-10-01T21:43:57.641549Z
+9	week9-vllm/results/C_tokens_2048.jsonl	send_epoch	2026-10-01T21:45:32.911993Z	2026-10-01T21:45:37.326542Z
+9	week9-vllm/results/C_tokens_2048.jsonl	done_epoch	2026-10-01T21:45:40.976637Z	2026-10-01T21:45:42.144196Z
+9	week9-vllm/results/C_tokens_4096.jsonl	send_epoch	2026-10-01T21:48:39.633864Z	2026-10-01T21:48:44.051006Z
+9	week9-vllm/results/C_tokens_4096.jsonl	done_epoch	2026-10-01T21:48:49.400591Z	2026-10-01T21:48:50.166513Z
+9	week9-vllm/results/C_tokens_8192.jsonl	send_epoch	2026-10-01T21:51:40.211521Z	2026-10-01T21:51:44.625073Z
+9	week9-vllm/results/C_tokens_8192.jsonl	done_epoch	2026-10-01T21:51:52.896896Z	2026-10-01T21:51:53.370732Z
+9	week9-vllm/results/D_kv_1g.jsonl	send_epoch	2026-10-01T21:54:34.796664Z	2026-10-01T21:54:34.837106Z
+9	week9-vllm/results/D_kv_1g.jsonl	done_epoch	2026-10-01T21:54:43.481081Z	2026-10-01T21:54:51.099236Z
+9	week9-vllm/results/D_kv_2g.jsonl	send_epoch	2026-10-01T21:57:20.040781Z	2026-10-01T21:57:20.080376Z
+9	week9-vllm/results/D_kv_2g.jsonl	done_epoch	2026-10-01T21:57:29.638011Z	2026-10-01T21:57:29.845922Z
+9	week9-vllm/results/D_kv_4g.jsonl	send_epoch	2026-10-01T21:58:54.740132Z	2026-10-01T21:58:54.794614Z
+9	week9-vllm/results/D_kv_4g.jsonl	done_epoch	2026-10-01T21:59:04.330143Z	2026-10-01T21:59:04.539585Z
+9	week9-vllm/results/D_kv_8g.jsonl	send_epoch	2026-10-01T22:00:28.106130Z	2026-10-01T22:00:28.153020Z
+9	week9-vllm/results/D_kv_8g.jsonl	done_epoch	2026-10-01T22:00:37.433146Z	2026-10-01T22:00:37.626920Z
+9	week9-vllm/results/E_unbounded.jsonl	send_epoch	2026-10-01T22:03:41.536994Z	2026-10-01T22:03:41.615365Z
+9	week9-vllm/results/E_unbounded.jsonl	done_epoch	2026-10-01T22:03:49.460205Z	2026-10-01T22:04:41.239141Z
+9	week9-vllm/results/E_qreq24.jsonl	send_epoch	2026-10-01T22:06:20.410468Z	2026-10-01T22:06:20.489544Z
+9	week9-vllm/results/E_qreq24.jsonl	done_epoch	2026-10-01T22:06:20.646427Z	2026-10-01T22:06:43.078726Z
+9	week9-vllm/results/F_unbounded.jsonl	send_epoch	2026-10-01T22:08:26.183242Z	2026-10-01T22:08:26.255146Z
+9	week9-vllm/results/F_unbounded.jsonl	done_epoch	2026-10-01T22:08:36.236996Z	2026-10-01T22:08:40.267133Z
+9	week9-vllm/results/F_qtokens64k.jsonl	send_epoch	2026-10-01T22:10:20.013788Z	2026-10-01T22:10:20.082950Z
+9	week9-vllm/results/F_qtokens64k.jsonl	done_epoch	2026-10-01T22:10:20.202408Z	2026-10-01T22:10:24.014994Z
+9	week9-vllm/telemetry/A_rate_0_5_start.txt	explicit timestamp log	2026-10-01T21:23:20Z	2026-10-01T21:23:20Z
+9	week9-vllm/telemetry/A_rate_0_5_end.txt	explicit timestamp log	2026-10-01T21:24:32Z	2026-10-01T21:24:32Z
+9	week9-vllm/telemetry/A_rate_1_start.txt	explicit timestamp log	2026-10-01T21:24:36Z	2026-10-01T21:24:36Z
+9	week9-vllm/telemetry/A_rate_1_end.txt	explicit timestamp log	2026-10-01T21:25:17Z	2026-10-01T21:25:17Z
+9	week9-vllm/telemetry/A_rate_2_start.txt	explicit timestamp log	2026-10-01T21:25:20Z	2026-10-01T21:25:20Z
+9	week9-vllm/telemetry/A_rate_2_end.txt	explicit timestamp log	2026-10-01T21:25:45Z	2026-10-01T21:25:45Z
+9	week9-vllm/telemetry/A_rate_4_start.txt	explicit timestamp log	2026-10-01T21:25:49Z	2026-10-01T21:25:49Z
+9	week9-vllm/telemetry/A_rate_4_end.txt	explicit timestamp log	2026-10-01T21:26:06Z	2026-10-01T21:26:06Z
+9	week9-vllm/telemetry/A_rate_6_start.txt	explicit timestamp log	2026-10-01T21:26:10Z	2026-10-01T21:26:10Z
+9	week9-vllm/telemetry/A_rate_6_end.txt	explicit timestamp log	2026-10-01T21:26:25Z	2026-10-01T21:26:25Z
+9	week9-vllm/telemetry/A_rate_8_start.txt	explicit timestamp log	2026-10-01T21:26:28Z	2026-10-01T21:26:28Z
+9	week9-vllm/telemetry/A_rate_8_end.txt	explicit timestamp log	2026-10-01T21:26:43Z	2026-10-01T21:26:43Z
+9	week9-vllm/telemetry/A_rate_12_start.txt	explicit timestamp log	2026-10-01T21:26:46Z	2026-10-01T21:26:46Z
+9	week9-vllm/telemetry/A_rate_12_end.txt	explicit timestamp log	2026-10-01T21:26:59Z	2026-10-01T21:26:59Z
+9	week9-vllm/telemetry/A_rate_16_start.txt	explicit timestamp log	2026-10-01T21:27:03Z	2026-10-01T21:27:03Z
+9	week9-vllm/telemetry/A_rate_16_end.txt	explicit timestamp log	2026-10-01T21:27:16Z	2026-10-01T21:27:16Z
+9	week9-vllm/telemetry/B_seqs_8_start.txt	explicit timestamp log	2026-10-01T21:30:01Z	2026-10-01T21:30:01Z
+9	week9-vllm/telemetry/B_seqs_8_end.txt	explicit timestamp log	2026-10-01T21:30:26Z	2026-10-01T21:30:26Z
+9	week9-vllm/telemetry/B_seqs_16_start.txt	explicit timestamp log	2026-10-01T21:33:14Z	2026-10-01T21:33:14Z
+9	week9-vllm/telemetry/B_seqs_16_end.txt	explicit timestamp log	2026-10-01T21:33:34Z	2026-10-01T21:33:34Z
+9	week9-vllm/telemetry/B_seqs_32_start.txt	explicit timestamp log	2026-10-01T21:36:22Z	2026-10-01T21:36:22Z
+9	week9-vllm/telemetry/B_seqs_32_end.txt	explicit timestamp log	2026-10-01T21:36:39Z	2026-10-01T21:36:39Z
+9	week9-vllm/telemetry/B_seqs_64_start.txt	explicit timestamp log	2026-10-01T21:38:05Z	2026-10-01T21:38:05Z
+9	week9-vllm/telemetry/B_seqs_64_end.txt	explicit timestamp log	2026-10-01T21:38:20Z	2026-10-01T21:38:20Z
+9	week9-vllm/telemetry/C_tokens_512_start.txt	explicit timestamp log	2026-10-01T21:40:33Z	2026-10-01T21:40:33Z
+9	week9-vllm/telemetry/C_tokens_512_end.txt	explicit timestamp log	2026-10-01T21:40:54Z	2026-10-01T21:40:54Z
+9	week9-vllm/telemetry/C_tokens_1024_start.txt	explicit timestamp log	2026-10-01T21:43:39Z	2026-10-01T21:43:39Z
+9	week9-vllm/telemetry/C_tokens_1024_end.txt	explicit timestamp log	2026-10-01T21:43:58Z	2026-10-01T21:43:58Z
+9	week9-vllm/telemetry/C_tokens_2048_start.txt	explicit timestamp log	2026-10-01T21:45:25Z	2026-10-01T21:45:25Z
+9	week9-vllm/telemetry/C_tokens_2048_end.txt	explicit timestamp log	2026-10-01T21:45:43Z	2026-10-01T21:45:43Z
+9	week9-vllm/telemetry/C_tokens_4096_start.txt	explicit timestamp log	2026-10-01T21:48:32Z	2026-10-01T21:48:32Z
+9	week9-vllm/telemetry/C_tokens_4096_end.txt	explicit timestamp log	2026-10-01T21:48:50Z	2026-10-01T21:48:50Z
+9	week9-vllm/telemetry/C_tokens_8192_start.txt	explicit timestamp log	2026-10-01T21:51:32Z	2026-10-01T21:51:32Z
+9	week9-vllm/telemetry/C_tokens_8192_end.txt	explicit timestamp log	2026-10-01T21:51:54Z	2026-10-01T21:51:54Z
+9	week9-vllm/telemetry/D_kv_1g_start.txt	explicit timestamp log	2026-10-01T21:54:27Z	2026-10-01T21:54:27Z
+9	week9-vllm/telemetry/D_kv_1g_end.txt	explicit timestamp log	2026-10-01T21:54:51Z	2026-10-01T21:54:51Z
+9	week9-vllm/telemetry/D_kv_2g_start.txt	explicit timestamp log	2026-10-01T21:57:12Z	2026-10-01T21:57:12Z
+9	week9-vllm/telemetry/D_kv_2g_end.txt	explicit timestamp log	2026-10-01T21:57:30Z	2026-10-01T21:57:30Z
+9	week9-vllm/telemetry/D_kv_4g_start.txt	explicit timestamp log	2026-10-01T21:58:46Z	2026-10-01T21:58:46Z
+9	week9-vllm/telemetry/D_kv_4g_end.txt	explicit timestamp log	2026-10-01T21:59:05Z	2026-10-01T21:59:05Z
+9	week9-vllm/telemetry/D_kv_8g_start.txt	explicit timestamp log	2026-10-01T22:00:20Z	2026-10-01T22:00:20Z
+9	week9-vllm/telemetry/D_kv_8g_end.txt	explicit timestamp log	2026-10-01T22:00:38Z	2026-10-01T22:00:38Z
+9	week9-vllm/telemetry/E_unbounded_start.txt	explicit timestamp log	2026-10-01T22:03:33Z	2026-10-01T22:03:33Z
+9	week9-vllm/telemetry/E_unbounded_end.txt	explicit timestamp log	2026-10-01T22:04:42Z	2026-10-01T22:04:42Z
+9	week9-vllm/telemetry/E_qreq24_start.txt	explicit timestamp log	2026-10-01T22:06:12Z	2026-10-01T22:06:12Z
+9	week9-vllm/telemetry/E_qreq24_end.txt	explicit timestamp log	2026-10-01T22:06:43Z	2026-10-01T22:06:43Z
+9	week9-vllm/telemetry/F_unbounded_start.txt	explicit timestamp log	2026-10-01T22:08:18Z	2026-10-01T22:08:18Z
+9	week9-vllm/telemetry/F_unbounded_end.txt	explicit timestamp log	2026-10-01T22:08:41Z	2026-10-01T22:08:41Z
+9	week9-vllm/telemetry/F_qtokens64k_start.txt	explicit timestamp log	2026-10-01T22:10:12Z	2026-10-01T22:10:12Z
+9	week9-vllm/telemetry/F_qtokens64k_end.txt	explicit timestamp log	2026-10-01T22:10:24Z	2026-10-01T22:10:24Z
