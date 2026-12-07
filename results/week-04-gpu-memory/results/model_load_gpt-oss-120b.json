@@ -1,0 +1,11 @@
+{
+  "model": "gpt-oss-120b",
+  "checkpoint_gib": 60.76776719093323,
+  "load_sec": 18.270622834563255,
+  "nvml_before_load_gib": 0.46875,
+  "nvml_after_load_gib": 71.40899658203125,
+  "torch_alloc_after_load_gib": 60.84853649139404,
+  "torch_reserved_after_load_gib": 70.4140625,
+  "gpu": "NVIDIA H100 PCIe",
+  "attention_backend": "kernels-community/vllm-flash-attn3"
+}
