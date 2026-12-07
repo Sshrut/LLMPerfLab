@@ -1,0 +1,18 @@
+{
+  "scenario": "kv_single",
+  "started_epoch": 1790709010.9987261,
+  "ended_epoch": 1790709013.2773697,
+  "wall_sec": 2.2786436080932617,
+  "requests": 1,
+  "successful": 1,
+  "failed": 0,
+  "status_counts": {
+    "200": 1
+  },
+  "total_output_tokens": 512,
+  "aggregate_output_tps": 224.69507657164286,
+  "mean_ttft_sec": 0.12803221866488457,
+  "p95_ttft_sec": 0.12803221866488457,
+  "mean_e2e_sec": 2.2595184054225683,
+  "p95_e2e_sec": 2.2595184054225683
+}

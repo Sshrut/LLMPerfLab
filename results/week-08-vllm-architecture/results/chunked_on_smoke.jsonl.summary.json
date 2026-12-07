@@ -1,0 +1,18 @@
+{
+  "scenario": "smoke",
+  "started_epoch": 1790709238.5409973,
+  "ended_epoch": 1790709239.293358,
+  "wall_sec": 0.7523608207702637,
+  "requests": 1,
+  "successful": 1,
+  "failed": 0,
+  "status_counts": {
+    "200": 1
+  },
+  "total_output_tokens": 32,
+  "aggregate_output_tps": 42.532783627991876,
+  "mean_ttft_sec": 0.6136424923315644,
+  "p95_ttft_sec": 0.6136424923315644,
+  "mean_e2e_sec": 0.7383453752845526,
+  "p95_e2e_sec": 0.7383453752845526
+}

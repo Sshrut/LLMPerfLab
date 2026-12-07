@@ -1,0 +1,18 @@
+{
+  "scenario": "continuous",
+  "started_epoch": 1790708990.2956417,
+  "ended_epoch": 1790709000.1609118,
+  "wall_sec": 9.865270137786865,
+  "requests": 4,
+  "successful": 4,
+  "failed": 0,
+  "status_counts": {
+    "200": 4
+  },
+  "total_output_tokens": 1968,
+  "aggregate_output_tps": 199.48769496559302,
+  "mean_ttft_sec": 2.6483618025667965,
+  "p95_ttft_sec": 4.347173877898603,
+  "mean_e2e_sec": 6.090412105433643,
+  "p95_e2e_sec": 9.246132275741546
+}

@@ -1,0 +1,18 @@
+{
+  "scenario": "pressure",
+  "started_epoch": 1790709909.5473428,
+  "ended_epoch": 1790709951.652436,
+  "wall_sec": 42.105093240737915,
+  "requests": 8,
+  "successful": 8,
+  "failed": 0,
+  "status_counts": {
+    "200": 8
+  },
+  "total_output_tokens": 28672,
+  "aggregate_output_tps": 680.9627480472836,
+  "mean_ttft_sec": 0.7103212656220421,
+  "p95_ttft_sec": 1.0299730569589882,
+  "mean_e2e_sec": 30.451521319220774,
+  "p95_e2e_sec": 40.8812149646692
+}

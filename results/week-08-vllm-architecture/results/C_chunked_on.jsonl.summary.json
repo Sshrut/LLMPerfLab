@@ -1,0 +1,18 @@
+{
+  "scenario": "chunked",
+  "started_epoch": 1790709249.971207,
+  "ended_epoch": 1790709257.5838716,
+  "wall_sec": 7.612664699554443,
+  "requests": 2,
+  "successful": 2,
+  "failed": 0,
+  "status_counts": {
+    "200": 2
+  },
+  "total_output_tokens": 1664,
+  "aggregate_output_tps": 218.5831197973807,
+  "mean_ttft_sec": 0.4760244870558381,
+  "p95_ttft_sec": 0.8514161577448248,
+  "mean_e2e_sec": 4.3867770396173,
+  "p95_e2e_sec": 7.272235525399446
+}
