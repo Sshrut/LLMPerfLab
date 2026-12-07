@@ -1,0 +1,28 @@
+{
+  "name": "p4_ctx4k_c8",
+  "model": "gpt-oss:20b",
+  "parallel": 4,
+  "max_queue": 512,
+  "num_ctx": 4096,
+  "concurrency": 8,
+  "requests": 8,
+  "num_predict": 64,
+  "successful": 8,
+  "failed": 0,
+  "status_counts": {
+    "200": 8
+  },
+  "wall_sec": 12.40567146986723,
+  "requests_per_sec": 0.6448663435454993,
+  "total_eval_tokens": 512,
+  "aggregate_output_tps": 41.27144598691196,
+  "mean_client_latency_sec": 7.290109142079018,
+  "median_client_latency_sec": 7.285514110233635,
+  "p95_client_latency_sec": 12.373070654459298,
+  "p99_client_latency_sec": 12.373070654459298,
+  "max_client_latency_sec": 12.373070654459298,
+  "mean_ttft_sec": 5.3563612723955885,
+  "p95_ttft_sec": 10.385640884749591,
+  "mean_prompt_eval_count": 1355,
+  "mean_ollama_decode_tps": 32.761219605124005
+}
