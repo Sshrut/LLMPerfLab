@@ -35,3 +35,10 @@ Tuning is a workload-specific tradeoff. More active sequences can increase aggre
 ## Source coverage
 
 Source scripts are recovered copies for review. Filtered data is under `results/week-09-vllm-tuning/`. Original raw logs and environment captures are retained privately.
+
+
+## Known Limitation
+
+During overload experiments E and F, the benchmark client counted HTTP 200 responses as successful requests even when no output tokens were generated. Consequently, the reported success rates and aggregate throughput are overstated.
+
+The original experimental outputs have been retained for transparency. This limitation does not affect the qualitative conclusions regarding request admission and overload behavior.
