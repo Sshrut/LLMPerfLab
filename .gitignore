@@ -1,0 +1,69 @@
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials.json
+secrets/
+.ssh/
+
+# Private experiment artifacts
+.local/
+private/
+raw-results/
+raw-logs/
+captures/
+environment/
+*.log
+*.pid
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Model weights and caches
+models/
+checkpoints/
+.cache/
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.bin
+
+# Compressed archives
+*.zip
+*.tar
+*.tar.gz
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Private runtime outputs
+**/environment/
+**/logs/
+**/failures/
+**/warmup/
+**/hf_home/
+**/hf_cache/
+**/xet/
+**/environment-variables.txt
+**/nvidia-smi-q.txt
+
+# Keep new experiment outputs private
+/experiments/**/results/
+/experiments/**/benchmarks/
+/experiments/**/telemetry/
+
