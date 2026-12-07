@@ -1,0 +1,16 @@
+{
+  "endpoint": "/generate-async-blocking",
+  "concurrency": 1,
+  "requests": 1,
+  "output_tokens_per_request": 64,
+  "successful": 1,
+  "failed": 0,
+  "wall_sec": 8.829402218107134,
+  "requests_per_sec": 0.11325795057214894,
+  "output_tokens_per_sec": 7.248508836617532,
+  "mean_latency_sec": 8.829101475887,
+  "median_latency_sec": 8.829101475887,
+  "p95_latency_sec": 8.829101475887,
+  "p99_latency_sec": 8.829101475887,
+  "max_latency_sec": 8.829101475887
+}

@@ -1,0 +1,16 @@
+{
+  "endpoint": "/generate-threaded",
+  "concurrency": 1,
+  "requests": 1,
+  "output_tokens_per_request": 64,
+  "successful": 1,
+  "failed": 0,
+  "wall_sec": 5.506092159077525,
+  "requests_per_sec": 0.1816170109596453,
+  "output_tokens_per_sec": 11.6234887014173,
+  "mean_latency_sec": 5.505838185548782,
+  "median_latency_sec": 5.505838185548782,
+  "p95_latency_sec": 5.505838185548782,
+  "p99_latency_sec": 5.505838185548782,
+  "max_latency_sec": 5.505838185548782
+}

@@ -1,0 +1,4 @@
+{"request_id": 0, "status_code": 200, "client_start_epoch": 1790123452.5959966, "client_end_epoch": 1790123473.2832358, "client_latency_sec": 20.6872382722795, "server_generate_sec": 5.244718884117901, "generated_tokens": 64}
+{"request_id": 1, "status_code": 200, "client_start_epoch": 1790123452.6250515, "client_end_epoch": 1790123473.2833571, "client_latency_sec": 20.658304842188954, "server_generate_sec": 5.212991615757346, "generated_tokens": 64}
+{"request_id": 2, "status_code": 200, "client_start_epoch": 1790123452.625715, "client_end_epoch": 1790123473.2830205, "client_latency_sec": 20.657304430846125, "server_generate_sec": 5.213396815117449, "generated_tokens": 64}
+{"request_id": 3, "status_code": 200, "client_start_epoch": 1790123452.6262004, "client_end_epoch": 1790123473.2812133, "client_latency_sec": 20.65501171303913, "server_generate_sec": 4.9658165741711855, "generated_tokens": 64}
