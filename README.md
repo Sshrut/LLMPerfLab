@@ -141,6 +141,13 @@ Original raw archives for Weeks 1 and 2 are unavailable; those weeks are represe
 
 ## Project Timeline
 
-Research conducted during August–October 2026.
+Research and experimentation were conducted between August and October 2026.
 
-The Git commit history represents the subsequent organization and publication of the original research artifacts, rather than artificially reconstructed experiment dates.
+The repository was organized and published in December 2026. Original experiment timestamps, benchmark results, and research findings have been preserved wherever available.
+
+The Git commit history reflects the subsequent organization and publication of the research artifacts.
+
+## License
+
+This project is licensed under the MIT License.
+See [LICENSE](LICENSE) for details.
