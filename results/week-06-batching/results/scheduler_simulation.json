@@ -1,0 +1,141 @@
+{
+  "requests": [
+    {
+      "id": "A",
+      "tokens": 20
+    },
+    {
+      "id": "B",
+      "tokens": 100
+    },
+    {
+      "id": "C",
+      "tokens": 500
+    },
+    {
+      "id": "D",
+      "tokens": 1000
+    },
+    {
+      "id": "E",
+      "tokens": 40
+    },
+    {
+      "id": "F",
+      "tokens": 80
+    },
+    {
+      "id": "G",
+      "tokens": 200
+    },
+    {
+      "id": "H",
+      "tokens": 300
+    }
+  ],
+  "slots": 4,
+  "static": {
+    "total_scheduler_steps": 1300,
+    "compute_slots": 5200,
+    "useful_tokens": 2240,
+    "wasted_slots": 2960,
+    "slot_utilization": 0.4307692307692308,
+    "batches": [
+      {
+        "batch_index": 0,
+        "requests": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "longest_request": 1000,
+        "compute_slots": 4000,
+        "useful_tokens": 1620,
+        "wasted_slots": 2380
+      },
+      {
+        "batch_index": 1,
+        "requests": [
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "longest_request": 300,
+        "compute_slots": 1200,
+        "useful_tokens": 620,
+        "wasted_slots": 580
+      }
+    ]
+  },
+  "continuous": {
+    "total_scheduler_steps": 1000,
+    "compute_slots": 2240,
+    "useful_tokens": 2240,
+    "wasted_slots": 0,
+    "slot_utilization": 1.0,
+    "events": [
+      {
+        "step": 20,
+        "event": "completed",
+        "request": "A"
+      },
+      {
+        "step": 20,
+        "event": "admitted",
+        "request": "E"
+      },
+      {
+        "step": 60,
+        "event": "completed",
+        "request": "E"
+      },
+      {
+        "step": 60,
+        "event": "admitted",
+        "request": "F"
+      },
+      {
+        "step": 100,
+        "event": "completed",
+        "request": "B"
+      },
+      {
+        "step": 100,
+        "event": "admitted",
+        "request": "G"
+      },
+      {
+        "step": 140,
+        "event": "completed",
+        "request": "F"
+      },
+      {
+        "step": 140,
+        "event": "admitted",
+        "request": "H"
+      },
+      {
+        "step": 300,
+        "event": "completed",
+        "request": "G"
+      },
+      {
+        "step": 440,
+        "event": "completed",
+        "request": "H"
+      },
+      {
+        "step": 500,
+        "event": "completed",
+        "request": "C"
+      },
+      {
+        "step": 1000,
+        "event": "completed",
+        "request": "D"
+      }
+    ]
+  }
+}

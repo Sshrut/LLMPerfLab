@@ -1,0 +1,26 @@
+{
+  "experiment": "B",
+  "mode": "uneven_static_batch",
+  "context": 512,
+  "budgets": [
+    20,
+    100,
+    500,
+    1000
+  ],
+  "finish_times_sec": [
+    1.1367153190076351,
+    5.81464609131217,
+    30.033271104097366,
+    59.03575337678194
+  ],
+  "batch_return_sec": 59.036473819985986,
+  "useful_output_tokens": 1620,
+  "total_decode_slots": 4000,
+  "wasted_decode_slots": 2380,
+  "useful_slot_fraction": 0.405,
+  "torch_peak_alloc_gib": 13.113698959350586,
+  "nvml_peak_gib": 16.60430908203125,
+  "gpu_util_avg_pct": 17.65986394557823,
+  "gpu_util_max_pct": 24
+}
